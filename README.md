@@ -1,16 +1,22 @@
-## Hi there 👋
+# Amogh Patwari
 
-<!--
-**amogh-patwari/amogh-patwari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Second-year student at Dayanand Sagar College of Engineering. I build with Java and Spring Boot, and I like understanding how data is stored, searched, and cached.
 
-Here are some ideas to get you started:
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![Go](https://img.shields.io/badge/Go-learning-00ADD8?style=flat&logo=go&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm into
+
+- Spring and Spring Boot
+- PostgreSQL and pgvector
+- Learning Go
+
+Interested in open source backend projects.
+
+## Reach me
+
+[amoghpatwari.25@gmail.com](mailto:amoghpatwari.25@gmail.com) · [LinkedIn](https://linkedin.com/in/amogh-patwari-766598384/)
