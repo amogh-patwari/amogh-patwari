@@ -1,6 +1,6 @@
 # Amogh Patwari
 
-Second-year student at Dayanand Sagar College of Engineering. I mostly write Java, and lately I've been building [echocache](https://github.com/amogh-patwari/echocache), a gateway that caches LLM responses in Redis so repeated questions don't hit the model twice.
+Second-year student at Dayanand Sagar College of Engineering. I mostly write Java, and lately I've been learning backend fundamentals by building projects like [echocache](https://github.com/amogh-patwari/echocache) and [url-shortener](https://github.com/amogh-patwari/url-shortener).
 
 Interested in open source backend projects.
 
