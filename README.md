@@ -1,6 +1,8 @@
 # Amogh Patwari
 
-Second-year student at Dayanand Sagar College of Engineering. I build with Java and Spring Boot, and I like understanding how data is stored, searched, and cached.
+Second-year student at Dayanand Sagar College of Engineering. I mostly write Java, and lately I've been building [echocache](https://github.com/amogh-patwari/echocache), a gateway that caches LLM responses in Redis so repeated questions don't hit the model twice.
+
+Interested in open source backend projects.
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
@@ -8,15 +10,5 @@ Second-year student at Dayanand Sagar College of Engineering. I build with Java 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-learning-00ADD8?style=flat&logo=go&logoColor=white)
-
-## What I'm into
-
-- Spring and Spring Boot
-- PostgreSQL and pgvector
-- Learning Go
-
-Interested in open source backend projects.
-
-## Reach me
 
 [amoghpatwari.25@gmail.com](mailto:amoghpatwari.25@gmail.com) · [LinkedIn](https://linkedin.com/in/amogh-patwari-766598384/)
